@@ -10,12 +10,12 @@ set $fileManager nautilus
 set $browser brave
 set $tone 5000
 
-set $wall /home/sugan/Pictures/gojo_v7.png
+set $wall /home/sugan/Pictures/wallpapers/hotd.jpg
 # output * bg $wall stretch
 
 font pango:JetBrainsMono Nerd Font 8
 
-xwayland disable
+# xwayland disable
 
 default_border pixel 1
 smart_borders on

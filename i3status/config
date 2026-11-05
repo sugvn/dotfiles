@@ -27,7 +27,7 @@ volume master {
 
 
 wireless _first_ {
-        format_up = "W: connected"
+        format_up = "W: %essid"
         format_down = "W: down"
 }
 

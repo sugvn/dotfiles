@@ -19,7 +19,7 @@ application/xhtml+xml=userapp-Firefox-WE5IV3.desktop
 application/x-extension-xhtml=userapp-Firefox-WE5IV3.desktop
 application/x-extension-xht=userapp-Firefox-WE5IV3.desktop
 x-scheme-handler/trash=xfce4-file-manager.desktop
-x-scheme-handler/mailto=xfce4-mail-reader.desktop
+x-scheme-handler/mailto=brave-browser.desktop
 x-scheme-handler/about=brave-browser.desktop
 x-scheme-handler/unknown=brave-browser.desktop
 

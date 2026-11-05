@@ -1,6 +1,6 @@
 function fish_greeting
         # echo "Its not easy, but its that simple )"
-        cat ~/Downloads/leetcode_attempt_notes.txt
+        # cat ~/Downloads/leetcode_attempt_notes.txt
 end
 
 zoxide init fish --cmd cd | source
