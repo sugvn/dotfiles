@@ -4,10 +4,11 @@ configuration {
   kb-accept-entry: "Return,KP_Enter,Control+m";
   kb-row-up: "Up,Control+k";
   kb-row-down: "Down,Control+j";
-  location: 0;
   show-icons: true;
+  icon-theme: "Tela-dark";
   display-drun: "Apps";
+  display-run: "Run";
+  display-window: "Windows";
 }
-
 
 @theme "theme"

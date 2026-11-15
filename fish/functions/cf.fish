@@ -1,3 +1,3 @@
-function cf --wraps='nvim ~/.config/sway/config' --description 'alias cf=nvim ~/.config/sway/config'
-    nvim ~/.config/sway/config $argv
+function cf --wraps='vim ~/.config/sway/config' --description 'alias cf=vim ~/.config/sway/config'
+    vim ~/.config/sway/config $argv
 end

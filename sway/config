@@ -141,7 +141,7 @@ bar {
 # Window rules
 
 for_window [workspace="5"] floating enable
-# for_window [app_id="firefox"] border none
+# for_window [class="Brave-Browser"] border pixel 1
 
 for_window [class="Chromium-browser"] mark Browser
 for_window [class="Brave-browser"] mark Browser
