@@ -19,6 +19,7 @@ order += "battery all"
 # order += "disk /"
 # order += "memory"
 order += "tztime local"
+order += "tztime date"
 volume master {
                 format = "V: %volume "
                 format_muted = "♪: muted (%volume) "
@@ -56,4 +57,7 @@ memory {
 
 tztime local {
         format = "%I:%M %p"
+}
+tztime date {
+		format = "%b %d"
 }

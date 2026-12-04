@@ -1,0 +1,14 @@
+configuration {
+  modi: "drun,run,window";
+  kb-remove-to-eol: "";
+  kb-accept-entry: "Return,KP_Enter,Control+m";
+  kb-row-up: "Up,Control+k";
+  kb-row-down: "Down,Control+j";
+  show-icons: true;
+  icon-theme: "Tela-dark";
+  display-drun: "Apps";
+  display-run: "Run";
+  display-window: "Windows";
+}
+
+@theme "theme"

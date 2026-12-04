@@ -6,14 +6,15 @@ set $right l
 
 set $term kitty
 set $menu rofi -show drun -terminal $term
-set $fileManager nautilus
+# set $menu Terminal=$term dmenu_run -fn "Iosevka Nerd Font:style=Medium:size=13"
+set $fileManager thunar
 set $browser brave
 set $tone 5000
 
-set $wall /home/sugan/Pictures/wallpapers/hotd.jpg
-# output * bg $wall stretch
+set $wall /home/sugan/Pictures/wallpapers/samurai.jpg
+# output * bg $wall fill
 
-font pango:JetBrainsMono Nerd Font 8
+font Iosevka Nerd Font Medium 10
 
 # xwayland disable
 
@@ -37,6 +38,7 @@ bindgesture swipe:right workspace prev
 bindgesture swipe:up exec $menu
 bindgesture swipe:down kill
 bindsym --border button3 kill
+bindsym --border $mod+button1 floating toggle
 
 bindsym $mod+u exec toggle_powermode.sh
 bindsym $mod+c exec hyprpicker -a
@@ -47,7 +49,7 @@ bindsym $mod+y exec kitty -e bluetui
 bindsym $mod+period exec rofimoji
 bindsym $mod+Return exec $term
 bindsym $mod+e exec $fileManager
-bindsym $mod+grave exec $browser # mod + `
+# bindsym $mod+grave exec $browser # mod + `
 bindsym $mod+q kill
 bindsym $mod+p exec $menu
 bindsym $mod+Shift+r reload
@@ -97,7 +99,7 @@ bindsym $mod+s layout toggle split
 bindsym $mod+w exec swaymsg layout toggle split tabbed
 # bindsym $mod+n bar mode toggle
 bindsym $mod+f fullscreen
-bindsym $mod+Shift+space floating toggle
+bindsym $mod+grave floating toggle
 bindsym $mod+space focus mode_toggle
 bindsym $mod+a focus parent
 bindsym $mod+Shift+minus move scratchpad
@@ -135,7 +137,7 @@ bar {
     position bottom
     status_command i3status
     height 15
-    font JetBrainsMono Nerd Font 11
+    font Iosevka Nerd Font Medium 11
 }
 
 # Window rules
@@ -145,7 +147,9 @@ for_window [workspace="5"] floating enable
 
 for_window [class="Chromium-browser"] mark Browser
 for_window [class="Brave-browser"] mark Browser
+for_window [class="Brave-browser"] border pixel 1
 for_window [class="firefox"]  mark Browser
+for_window [app_id="kitty"]  mark Term
 for_window [app_id="Chromium-browser"] mark Browser
 for_window [app_id="brave-browser"] mark Browser
 for_window [app_id="firefox"] mark Browser

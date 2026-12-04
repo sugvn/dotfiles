@@ -37,4 +37,4 @@ application/x-extension-xht=userapp-Firefox-WE5IV3.desktop;
 inode/directory=xfce4-file-manager.desktop;
 x-scheme-handler/trash=xfce4-file-manager.desktop;
 x-scheme-handler/mailto=xfce4-mail-reader.desktop;
-application/pdf=brave-browser.desktop;
+application/pdf=org.pwmt.zathura-pdf-poppler.desktop;brave-browser.desktop;
