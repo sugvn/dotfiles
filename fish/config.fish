@@ -27,3 +27,5 @@ function __print_pwd --on-variable PWD
     set -l normal (set_color normal)
     printf '%s%s%s\n' $yellow $PWD $normal
 end
+
+abbr --add rf "rm -rf"
